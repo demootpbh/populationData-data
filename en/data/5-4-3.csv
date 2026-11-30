@@ -395,7 +395,7 @@ Year,UNIT_MEASURE,Type of education,Sex,Value
 2024,Number,Health and social protection,F,1201
 2024,Number,Services,F,291
 2024,Number,Unknown,F,0
-2025,Number,Total,Both sexes,12972
+2025,Number,Total,Both sexes,9025
 2025,Number,Education,Both sexes,853
 2025,Number,Arts and humanities,Both sexes,789
 2025,Number,"Social sciences, journalism and information",Both sexes,1023
@@ -407,7 +407,7 @@ Year,UNIT_MEASURE,Type of education,Sex,Value
 2025,Number,Health and social protection,Both sexes,1285
 2025,Number,Services,Both sexes,726
 2025,Number,Unknown,Both sexes,0
-2025,Number,Total,M,4754
+2025,Number,Total,M,3433
 2025,Number,Education,M,139
 2025,Number,Arts and humanities,M,254
 2025,Number,"Social sciences, journalism and information",M,350
@@ -419,7 +419,7 @@ Year,UNIT_MEASURE,Type of education,Sex,Value
 2025,Number,Health and social protection,M,223
 2025,Number,Services,M,463
 2025,Number,Unknown,M,0
-2025,Number,Total,F,8218
+2025,Number,Total,F,5592
 2025,Number,Education,F,714
 2025,Number,Arts and humanities,F,535
 2025,Number,"Social sciences, journalism and information",F,673
