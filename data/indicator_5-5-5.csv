@@ -395,6 +395,45 @@ Year,UNIT_MEASURE,type_of_education,SEX,Value
 2024,NUMBER,health_and_social_protection,F,1246
 2024,NUMBER,services,F,274
 2024,NUMBER,unknown,F,0
+2025,NUMBER,total,_T,12377
+2025,NUMBER,education,_T,825
+2025,NUMBER,arts_and_humanities,_T,990
+2025,NUMBER,social_sciences_journalism_and_information,_T,2550
+2025,NUMBER,business_administration_and_the_law_of_everything,_T,2436
+2025NUMBER,natural_sciences_mathematics_and_statistics_of_all,_T,451
+2025,NUMBER,information_and_communication_technologies,_T,832
+2025,NUMBER,engineering_manufacturing_and_construction,_T,2007
+2025,NUMBER,agriculture_forestry_fisheries_and_veterinary_medicine,_T,331
+2025,NUMBER,health_and_social_protection,_T,1396
+2025NUMBER,services,_T,559
+2025,NUMBER,unknown,_T,0
+2025,NUMBER,total,M,4375
+2025,NUMBER,education,M,179
+2025,NUMBER,arts_and_humanities,M,356
+2025,NUMBER,social_sciences_journalism_and_information,M,778
+2025,NUMBER,business_administration_and_the_law_of_everything,M,777
+2025,NUMBER,natural_sciences_mathematics_and_statistics_of_all,M,144
+2025,NUMBER,information_and_communication_technologies,M,476
+2025,NUMBER,engineering_manufacturing_and_construction,M,932
+2025,NUMBER,agriculture_forestry_fisheries_and_veterinary_medicine,M,169
+2025,NUMBER,health_and_social_protection,M,281
+2025,NUMBER,services,M,283
+2025,NUMBER,unknown,M,0
+2025,NUMBER,total,F,8002
+2025,NUMBER,education,F,646
+2025,NUMBER,arts_and_humanities,F,634
+2025,NUMBER,social_sciences_journalism_and_information,F,1772
+2025,NUMBER,business_administration_and_the_law_of_everything,F,1659
+2025,NUMBER,natural_sciences_mathematics_and_statistics_of_all,F,307
+2025,NUMBER,information_and_communication_technologies,F,356
+2025,NUMBER,engineering_manufacturing_and_construction,F,1075
+2025,NUMBER,agriculture_forestry_fisheries_and_veterinary_medicine,F,162
+2025,NUMBER,health_and_social_protection,F,1115
+2025,NUMBER,services,F,276
+2025,NUMBER,unknown,F,0
+
+
+
 
 
 
