@@ -395,6 +395,39 @@ Year,UNIT_MEASURE,Type of education,Sex,Value
 2024,Number,Health and social protection,F,1201
 2024,Number,Services,F,291
 2024,Number,Unknown,F,0
-2025,Number,Total,Both sexes,10220
-2025,Number,Total,M,3677
-2025,Number,Total,F,6543
+2025,Number,Total,Both sexes,12972
+2025,Number,Education,Both sexes,853
+2025,Number,Arts and humanities,Both sexes,789
+2025,Number,"Social sciences, journalism and information",Both sexes,1023
+2025,Number,Business administration and the law,Both sexes,1784
+2025,Number,"Natural sciences, mathematics and statistics",Both sexes,227
+2025,Number,Information and communication technologies,Both sexes,931
+2025,Number,"Engineering, manufacturing and construction",Both sexes,1227
+2025,Number,"Agriculture, forestry, fisheries and veterinary medicine",Both sexes,180
+2025,Number,Health and social protection,Both sexes,1285
+2025,Number,Services,Both sexes,726
+2025,Number,Unknown,Both sexes,0
+2025,Number,Total,M,4754
+2025,Number,Education,M,139
+2025,Number,Arts and humanities,M,254
+2025,Number,"Social sciences, journalism and information",M,350
+2025,Number,Business administration and the law,M,607
+2025,Number,"Natural sciences, mathematics and statistics",M,62
+2025,Number,Information and communication technologies,M,632
+2025,Number,"Engineering, manufacturing and construction",M,604
+2025,Number,"Agriculture, forestry, fisheries and veterinary medicine",M,99
+2025,Number,Health and social protection,M,223
+2025,Number,Services,M,463
+2025,Number,Unknown,M,0
+2025,Number,Total,F,8218
+2025,Number,Education,F,714
+2025,Number,Arts and humanities,F,535
+2025,Number,"Social sciences, journalism and information",F,673
+2025,Number,Business administration and the law,F,1177
+2025,Number,"Natural sciences, mathematics and statistics",F,165
+2025,Number,Information and communication technologies,F,299
+2025,Number,"Engineering, manufacturing and construction",F,543
+2025,Number,"Agriculture, forestry, fisheries and veterinary medicine",F,81
+2025,Number,Health and social protection,F,1062
+2025,Number,Services,F,263
+2025,Number,Unknown,F,0
