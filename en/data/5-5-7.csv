@@ -395,3 +395,39 @@ Year,UNIT_MEASURE,Type of education,Sex,Value
 2024,Number,Health and social protection,F,329
 2024,Number,Services,F,94
 2024,Number,Unknown,F,0
+2025,Number,Total,Both sexes,2818
+2025,Number,Education,Both sexes,346
+2025,Number,Arts and humanities,Both sexes,254
+2025,Number,"Social sciences, journalism and information",Both sexes,307
+2025,Number,Business administration and the law,Both sexes,392
+2025,Number,"Natural sciences, mathematics and statistics",Both sexes,156
+2025,Number,Information and communication technologies,Both sexes,144
+2025,Number,"Engineering, manufacturing and construction",Both sexes,515
+2025,Number,"Agriculture, forestry, fisheries and veterinary medicine",Both sexes,70
+2025,Number,Health and social protection,Both sexes,449
+2025,Number,Services,Both sexes,185
+2025,Number,Unknown,Both sexes,0
+2025,Number,Total,M,992
+2025,Number,Education,M,60
+2025,Number,Arts and humanities,M,67
+2025,Number,"Social sciences, journalism and information",M,99
+2025,Number,Business administration and the law,M,121
+2025,Number,"Natural sciences, mathematics and statistics",M,43
+2025,Number,Information and communication technologies,M,93
+2025,Number,"Engineering, manufacturing and construction",M,267
+2025,Number,"Agriculture, forestry, fisheries and veterinary medicine",M,30
+2025,Number,Health and social protection,M,98
+2025,Number,Services,M,108
+2025,Number,Unknown,M,0
+2025,Number,Total,F,1826
+2025,Number,Education,F,286
+2025,Number,Arts and humanities,F,187
+2025,Number,"Social sciences, journalism and information",F,208
+2025,Number,Business administration and the law,F,271
+2025,Number,"Natural sciences, mathematics and statistics",F,113
+2025,Number,Information and communication technologies,F,51
+2025,Number,"Engineering, manufacturing and construction",F,248
+2025,Number,"Agriculture, forestry, fisheries and veterinary medicine",F,34
+2025,Number,Health and social protection,F,351
+2025,Number,Services,F,77
+2024,Number,Unknown,F,0
