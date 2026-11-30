@@ -400,7 +400,7 @@ Year,UNIT_MEASURE,type_of_education,SEX,Value
 2025,NUMBER,arts_and_humanities,_T,990
 2025,NUMBER,social_sciences_journalism_and_information,_T,2550
 2025,NUMBER,business_administration_and_the_law_of_everything,_T,2436
-2025NUMBER,natural_sciences_mathematics_and_statistics_of_all,_T,451
+2025,NUMBER,natural_sciences_mathematics_and_statistics_of_all,_T,451
 2025,NUMBER,information_and_communication_technologies,_T,832
 2025,NUMBER,engineering_manufacturing_and_construction,_T,2007
 2025,NUMBER,agriculture_forestry_fisheries_and_veterinary_medicine,_T,331
