@@ -405,7 +405,7 @@ Year,UNIT_MEASURE,type_of_education,SEX,Value
 2025,NUMBER,engineering_manufacturing_and_construction,_T,2007
 2025,NUMBER,agriculture_forestry_fisheries_and_veterinary_medicine,_T,331
 2025,NUMBER,health_and_social_protection,_T,1396
-2025NUMBER,services,_T,559
+2025,NUMBER,services,_T,559
 2025,NUMBER,unknown,_T,0
 2025,NUMBER,total,M,4375
 2025,NUMBER,education,M,179
