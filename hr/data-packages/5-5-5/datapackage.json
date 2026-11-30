@@ -12,7 +12,7 @@
         "fields": [
           {
             "name": "Year",
-            "type": "string",
+            "type": "integer",
             "title": "Godina"
           },
           {
@@ -37,7 +37,6 @@
                 "Zdravstvo i socijalna skrb",
                 "Usluge",
                 "Nepoznato",
-                "Oba spola",
                 ""
               ]
             },
@@ -51,8 +50,6 @@
                 "Oba spola",
                 "M",
                 "Ž",
-                "451",
-                "559",
                 ""
               ]
             },
@@ -60,7 +57,7 @@
           },
           {
             "name": "Value",
-            "type": "number",
+            "type": "integer",
             "title": "Vrijednost"
           }
         ]
