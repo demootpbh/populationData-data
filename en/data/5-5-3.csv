@@ -131,6 +131,18 @@ Year,UNIT_MEASURE,Type of education,Sex,Value
 2024,Number,Health and social protection,Both sexes,982
 2024,Number,Services,Both sexes,17
 2024,Number,Unknown,Both sexes,0
+2025,Number,Total,Both sexes,1000
+2025,Number,Education,Both sexes,1
+2025,Number,Arts and humanities,Both sexes,5
+2025,Number,"Social sciences, journalism and information",Both sexes,14
+2025,Number,Business administration and the law,Both sexes,0
+2025,Number,"Natural sciences, mathematics and statistics",Both sexes,0
+2025,Number,Information and communication technologies,Both sexes,0
+2025,Number,"Engineering, manufacturing and construction",Both sexes,0
+2025,Number,"Agriculture, forestry, fisheries and veterinary medicine",Both sexes,23
+2025,Number,Health and social protection,Both sexes,949
+2025,Number,Services,Both sexes,8
+2025,Number,Unknown,Both sexes,0
 2014,Number,Total,M,247
 2014,Number,Education,M,0
 2014,Number,Arts and humanities,M,11
@@ -263,6 +275,18 @@ Year,UNIT_MEASURE,Type of education,Sex,Value
 2024,Number,Health and social protection,M,268
 2024,Number,Services,M,8
 2024,Number,Unknown,M,0
+2025,Number,Total,M,271
+2025,Number,Education,M,0
+2025,Number,Arts and humanities,M,5
+2025,Number,"Social sciences, journalism and information",M,9
+2025,Number,Business administration and the law,M,0
+2025,Number,"Natural sciences, mathematics and statistics",M,0
+2025,Number,Information and communication technologies,M,0
+2025,Number,"Engineering, manufacturing and construction",M,0
+2025,Number,"Agriculture, forestry, fisheries and veterinary medicine",M,6
+2025,Number,Health and social protection,M,247
+2025,Number,Services,M,4
+2025,Number,Unknown,M,0
 2014,Number,Total,F,544
 2014,Number,Education,F,0
 2014,Number,Arts and humanities,F,10
@@ -395,3 +419,15 @@ Year,UNIT_MEASURE,Type of education,Sex,Value
 2024,Number,Health and social protection,F,714
 2024,Number,Services,F,9
 2024,Number,Unknown,F,0
+2025,Number,Total,F,702
+2025,Number,Education,F,1
+2025,Number,Arts and humanities,F,0
+2025,Number,"Social sciences, journalism and information",F,5
+2025,Number,Business administration and the law,F,0
+2025,Number,"Natural sciences, mathematics and statistics",F,0
+2025,Number,Information and communication technologies,F,0
+2025,Number,"Engineering, manufacturing and construction",F,0
+2025,Number,"Agriculture, forestry, fisheries and veterinary medicine",F,17
+2025,Number,Health and social protection,F,702
+2025,Number,Services,F,4
+2025,Number,Unknown,F,0

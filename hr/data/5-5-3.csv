@@ -131,6 +131,18 @@ Year,UNIT_MEASURE,Vrsta obrazovanja,Spol,Value
 2024,Broj,Zdravstvo i socijalna skrb,Oba spola,982
 2024,Broj,Usluge,Oba spola,17
 2024,Broj,Nepoznato,Oba spola,0
+2025,Broj,Ukupno,Oba spola,1000
+2025,Broj,Obrazovanje,Oba spola,1
+2025,Broj,Umjetnost i humanističke znanosti,Oba spola,5
+2025,Broj,"Društvene znanosti, novinarstvo i informiranje",Oba spola,14
+2025,Broj,"Poslovanje, administracija i pravo",Oba spola,0
+2025,Broj,"Prirodne znanosti, matematika i statistika",Oba spola,0
+2025,Broj,Informacijske i komunikacijske tehnologije,Oba spola,0
+2025,Broj,"Inženjerstvo, proizvodnja i građevinarstvo",Oba spola,0
+2025,Broj,"Poljoprivreda, šumarstvo, ribarstvo i veterinarstvo",Oba spola,23
+2025,Broj,Zdravstvo i socijalna skrb,Oba spola,949
+2025,Broj,Usluge,Oba spola,8
+2025,Broj,Nepoznato,Oba spola,0
 2014,Broj,Ukupno,M,247
 2014,Broj,Obrazovanje,M,0
 2014,Broj,Umjetnost i humanističke znanosti,M,11
@@ -263,6 +275,18 @@ Year,UNIT_MEASURE,Vrsta obrazovanja,Spol,Value
 2024,Broj,Zdravstvo i socijalna skrb,M,268
 2024,Broj,Usluge,M,8
 2024,Broj,Nepoznato,M,0
+2025,Broj,Ukupno,M,271
+2025,Broj,Obrazovanje,M,0
+2025,Broj,Umjetnost i humanističke znanosti,M,5
+2025,Broj,"Društvene znanosti, novinarstvo i informiranje",M,9
+2025,Broj,"Poslovanje, administracija i pravo",M,0
+2025,Broj,"Prirodne znanosti, matematika i statistika",M,0
+2025,Broj,Informacijske i komunikacijske tehnologije,M,0
+2025,Broj,"Inženjerstvo, proizvodnja i građevinarstvo",M,0
+2025,Broj,"Poljoprivreda, šumarstvo, ribarstvo i veterinarstvo",M,6
+2025,Broj,Zdravstvo i socijalna skrb,M,247
+2025,Broj,Usluge,M,4
+2025,Broj,Nepoznato,M,0
 2014,Broj,Ukupno,Ž,544
 2014,Broj,Obrazovanje,Ž,0
 2014,Broj,Umjetnost i humanističke znanosti,Ž,10
@@ -395,3 +419,15 @@ Year,UNIT_MEASURE,Vrsta obrazovanja,Spol,Value
 2024,Broj,Zdravstvo i socijalna skrb,Ž,714
 2024,Broj,Usluge,Ž,9
 2024,Broj,Nepoznato,Ž,0
+2025,Broj,Ukupno,Ž,702
+2025,Broj,Obrazovanje,Ž,1
+2025,Broj,Umjetnost i humanističke znanosti,Ž,0
+2025,Broj,"Društvene znanosti, novinarstvo i informiranje",Ž,5
+2025,Broj,"Poslovanje, administracija i pravo",Ž,0
+2025,Broj,"Prirodne znanosti, matematika i statistika",Ž,0
+2025,Broj,Informacijske i komunikacijske tehnologije,Ž,0
+2025,Broj,"Inženjerstvo, proizvodnja i građevinarstvo",Ž,0
+2025,Broj,"Poljoprivreda, šumarstvo, ribarstvo i veterinarstvo",Ž,17
+2025,Broj,Zdravstvo i socijalna skrb,Ž,702
+2025,Broj,Usluge,Ž,4
+2025,Broj,Nepoznato,Ž,0
