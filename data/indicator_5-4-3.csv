@@ -395,7 +395,7 @@ Year,UNIT_MEASURE,type_of_education,SEX,Value
 2024,NUMBER,health_and_social_protection,F,1201
 2024,NUMBER,services,F,291
 2024,NUMBER,unknown,F,0
-2025,NUMBER,total,_T,12972
+2025,NUMBER,total,_T,9025
 2025,NUMBER,education,_T,853
 2025,NUMBER,arts_and_humanities,_T,789
 2025,NUMBER,social_sciences_journalism_and_information,_T,1023
@@ -407,7 +407,7 @@ Year,UNIT_MEASURE,type_of_education,SEX,Value
 2025,NUMBER,health_and_social_protection,_T,1285
 2025,NUMBER,services,_T,726
 2025,NUMBER,unknown,_T,0
-2025,NUMBER,total,M,4754
+2025,NUMBER,total,M,3433
 2025,NUMBER,education,M,139
 2025,NUMBER,arts_and_humanities,M,254
 2025,NUMBER,social_sciences_journalism_and_information,M,350
@@ -419,7 +419,7 @@ Year,UNIT_MEASURE,type_of_education,SEX,Value
 2025,NUMBER,health_and_social_protection,M,223
 2025,NUMBER,services,M,463
 2025,NUMBER,unknown,M,0
-2025,NUMBER,total,F,8218
+2025,NUMBER,total,F,5592
 2025,NUMBER,education,F,714
 2025,NUMBER,arts_and_humanities,F,535
 2025,NUMBER,social_sciences_journalism_and_information,F,673
