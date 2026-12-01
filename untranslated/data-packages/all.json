@@ -3054,7 +3054,7 @@
         "fields": [
           {
             "name": "Year",
-            "type": "integer"
+            "type": "string"
           },
           {
             "name": "UNIT_MEASURE",
@@ -3077,6 +3077,7 @@
                 "health_and_social_protection",
                 "services",
                 "unknown",
+                "_T",
                 ""
               ]
             }
@@ -3089,13 +3090,14 @@
                 "_T",
                 "M",
                 "F",
+                "990",
                 ""
               ]
             }
           },
           {
             "name": "Value",
-            "type": "integer"
+            "type": "number"
           }
         ]
       },
