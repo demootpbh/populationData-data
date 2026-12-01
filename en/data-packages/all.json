@@ -3314,7 +3314,6 @@
             "constraints": {
               "enum": [
                 "",
-                "990",
                 "F",
                 "M",
                 "Both sexes"
@@ -3329,7 +3328,7 @@
           },
           {
             "name": "Value",
-            "type": "number",
+            "type": "integer",
             "title": "Value"
           },
           {
@@ -3343,7 +3342,6 @@
             "constraints": {
               "enum": [
                 "",
-                "Both sexes",
                 "Agriculture, forestry, fisheries and veterinary medicine",
                 "Arts and humanities",
                 "Business administration and the law",

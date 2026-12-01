@@ -3077,7 +3077,6 @@
                 "health_and_social_protection",
                 "services",
                 "unknown",
-                "_T",
                 ""
               ]
             }
@@ -3090,14 +3089,13 @@
                 "_T",
                 "M",
                 "F",
-                "990",
                 ""
               ]
             }
           },
           {
             "name": "Value",
-            "type": "number"
+            "type": "integer"
           }
         ]
       },
