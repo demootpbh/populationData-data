@@ -396,38 +396,38 @@ Year,UNIT_MEASURE,Type of education,Sex,Value
 2024,Number,Services,F,16
 2024,Number,Unknown,F,0
 2025,Number,Total,Both sexes,1811
-2025,Number,Education,Both sexes,154
-2025,Number,Arts and humanities,Both sexes,217
-2025,Number,"Social sciences, journalism and information",Both sexes,291
-2025,Number,Business administration and the law,Both sexes,231
-2025,Number,"Natural sciences, mathematics and statistics",Both sexes,134
-2025,Number,Information and communication technologies,Both sexes,65
-2025,Number,"Engineering, manufacturing and construction",Both sexes,175
-2025,Number,"Agriculture, forestry, fisheries and veterinary medicine",Both sexes,64
-2025,Number,Health and social protection,Both sexes,417
-2025,Number,Services,Both sexes,53
-2025,Number,Unknown,Both sexes,0
-2025,Number,Total,M,843
-2025,Number,Education,M,72
-2025,Number,Arts and humanities,M,109
-2025,Number,"Social sciences, journalism and information",M,137
-2025,Number,Business administration and the law,M,101
-2025,Number,"Natural sciences, mathematics and statistics",M,61
-2025,Number,Information and communication technologies,M,51
-2025,Number,"Engineering, manufacturing and construction",M,103
-2025,Number,"Agriculture, forestry, fisheries and veterinary medicine",M,25
-2025,Number,Health and social protection,M,167
-2025,Number,Services,M,36
-2025,Number,Unknown,M,0
-2025,Number,Total,F,968
-2025,Number,Education,F,82
-2025,Number,Arts and humanities,F,108
-2025,Number,"Social sciences, journalism and information",F,154
-2025,Number,Business administration and the law,F,130
-2025,Number,"Natural sciences, mathematics and statistics",F,73
-2025,Number,Information and communication technologies,F,24
-2025,Number,"Engineering, manufacturing and construction",F,72
-2025,Number,"Agriculture, forestry, fisheries and veterinary medicine",F,43
-2025,Number,Health and social protection,F,269
-2025,Number,Services,F,17
-2025,Number,Unknown,F,0
+2025/26,Number,Education,Both sexes,154
+2025/26,Number,Arts and humanities,Both sexes,217
+2025/26,Number,"Social sciences, journalism and information",Both sexes,291
+2025/26,Number,Business administration and the law,Both sexes,231
+2025/26,Number,"Natural sciences, mathematics and statistics",Both sexes,134
+2025/26,Number,Information and communication technologies,Both sexes,65
+2025/26,Number,"Engineering, manufacturing and construction",Both sexes,175
+2025/26,Number,"Agriculture, forestry, fisheries and veterinary medicine",Both sexes,64
+2025/26,Number,Health and social protection,Both sexes,417
+2025/26,Number,Services,Both sexes,53
+2025/26,Number,Unknown,Both sexes,0
+2025/26,Number,Total,M,843
+2025/26,Number,Education,M,72
+2025/26,Number,Arts and humanities,M,109
+2025/26,Number,"Social sciences, journalism and information",M,137
+2025/26,Number,Business administration and the law,M,101
+2025/26,Number,"Natural sciences, mathematics and statistics",M,61
+2025/26,Number,Information and communication technologies,M,51
+2025/26,Number,"Engineering, manufacturing and construction",M,103
+2025/26,Number,"Agriculture, forestry, fisheries and veterinary medicine",M,25
+2025/26,Number,Health and social protection,M,167
+2025/26,Number,Services,M,36
+2025/26,Number,Unknown,M,0
+2025/26,Number,Total,F,968
+2025/26,Number,Education,F,82
+2025/26,Number,Arts and humanities,F,108
+2025/26,Number,"Social sciences, journalism and information",F,154
+2025/26,Number,Business administration and the law,F,130
+2025/26,Number,"Natural sciences, mathematics and statistics",F,73
+2025/26,Number,Information and communication technologies,F,24
+2025/26,Number,"Engineering, manufacturing and construction",F,72
+2025/26,Number,"Agriculture, forestry, fisheries and veterinary medicine",F,43
+2025/26,Number,Health and social protection,F,269
+2025/26,Number,Services,F,17
+2025/26,Number,Unknown,F,0
