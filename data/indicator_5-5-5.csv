@@ -397,7 +397,7 @@ Year,UNIT_MEASURE,type_of_education,SEX,Value
 2024,NUMBER,unknown,F,0
 2025/26,NUMBER,total,_T,12377
 2025/26,NUMBER,education,_T,825
-2025/26NUMBER,arts_and_humanities,_T,990
+2025/26,NUMBER,arts_and_humanities,_T,990
 2025/26,NUMBER,social_sciences_journalism_and_information,_T,2550
 2025/26,NUMBER,business_administration_and_the_law_of_everything,_T,2436
 2025/26,NUMBER,natural_sciences_mathematics_and_statistics_of_all,_T,451
@@ -431,6 +431,7 @@ Year,UNIT_MEASURE,type_of_education,SEX,Value
 2025/26,NUMBER,health_and_social_protection,F,1115
 2025/26,NUMBER,services,F,276
 2025/26,NUMBER,unknown,F,0
+
 
 
 
